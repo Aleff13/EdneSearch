@@ -1,0 +1,37 @@
+# Build output
+bin/
+obj/
+
+# SQLite databases
+*.db
+*.db-shm
+*.db-wal
+
+# Lucene index
+lucene-index/
+
+# User-specific Visual Studio files
+*.user
+*.suo
+.vs/
+
+# Rider
+.idea/
+
+# NuGet
+*.nupkg
+*.snupkg
+packages/
+project.lock.json
+project.fragment.lock.json
+
+# dotnet publish output
+publish/
+
+# Environment / secrets
+appsettings.*.json
+!appsettings.json
+
+# OS
+.DS_Store
+Thumbs.db
